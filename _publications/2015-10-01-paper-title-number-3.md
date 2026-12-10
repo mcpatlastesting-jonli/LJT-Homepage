@@ -6,7 +6,7 @@ permalink: /publication/2024-universal-truthfulness-hyperplane
 excerpt: 'First-author work on a universal truthfulness hyperplane inside large language models.'
 date: "2024"
 venue: 'EMNLP 2024'
-citation: 'Shiqi Chen, Yu Cheng, Junxian He, et al. (2024). "On the Universal Truthfulness Hyperplane Inside LLMs." EMNLP 2024.'
+citation: 'Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. (2024). "On the Universal Truthfulness Hyperplane Inside LLMs." EMNLP 2024.'
 ---
 First author: Junteng Liu.
 
